@@ -52,7 +52,7 @@ The bots run 24/7 on a Raspberry Pi 5 at home, and the small web services run on
 **[discord-rice](https://github.com/Plyxen/discord-rice)** · TypeScript, CSS<br />
 Makes Discord look like a tiling-WM Linux rice. A theme and a few plugins for Vencord and BetterDiscord.
 
-**[steam-rice](https://github.com/Plyxen/steam-rice)** · CSS<br />
+**[steam-rice](https://github.com/Plyxen/steam-rice)** · JavaScript, CSS<br />
 The same look for Steam, as a Millennium theme.
 
 **[claude-code-multi-pc](https://github.com/Plyxen/claude-code-multi-pc)** · JavaScript, Cloudflare Workers<br />
@@ -64,11 +64,16 @@ An Android app for small shops: shelf price labels, stock and ordering.
 **[csgo-chat-translator](https://github.com/Plyxen/csgo-chat-translator)** · C#<br />
 A Windows tray app that translates Russian chat in legacy CS:GO, both ways.
 
+**[marketalerts](https://github.com/Plyxen/marketalerts)** · Python<br />
+Discord alerts for SEC filings, news and price drops on the stocks and funds you hold.
+
 **Aion 2 DPS Meter** · C#, WPF · private<br />
 Damage meter and combat overlay for Aion 2 that reads the game's packets passively.
 
 **Car-bot and AoD** · Python · private<br />
 Discord bots for my own server and for a Warframe clan: moderation, tickets, events and giveaways.
+
+I also contribute to [AnyPS5](https://github.com/boykopovar/AnyPS5) (C++, ports PS5 executables to Linux and Windows), [Millennium](https://github.com/SteamClientHomebrew/Millennium) (Steam themes and plugins) and [rea](https://github.com/morluto/rea) (reverse engineering with agents).
 
 <!-- Generated daily by .github/workflows/snake.yml into the "output" branch -->
 <p align="center">
