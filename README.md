@@ -49,8 +49,8 @@ The bots run 24/7 on a Raspberry Pi 5 at home, and the small web services run on
 
 ## Projects
 
-**[discord-rice](https://github.com/Plyxen/discord-rice)** · TypeScript, CSS<br />
-Makes Discord look like a tiling-WM Linux rice. A theme and a few plugins for Vencord and BetterDiscord.
+**[discord-rice](https://github.com/Plyxen/discord-rice)** · JavaScript, TypeScript, CSS<br />
+Makes Discord look like a tiling-WM Linux rice. A theme and a few plugins for Vencord and BetterDiscord, and a version for Discord's new Phoenix app.
 
 **[steam-rice](https://github.com/Plyxen/steam-rice)** · JavaScript, CSS<br />
 The same look for Steam, as a Millennium theme.
@@ -73,7 +73,7 @@ Damage meter and combat overlay for Aion 2 that reads the game's packets passive
 **Car-bot and AoD** · Python · private<br />
 Discord bots for my own server and for a Warframe clan: moderation, tickets, events and giveaways.
 
-I also contribute to [AnyPS5](https://github.com/boykopovar/AnyPS5) (C++, ports PS5 executables to Linux and Windows), [Millennium](https://github.com/SteamClientHomebrew/Millennium) (Steam themes and plugins) and [rea](https://github.com/morluto/rea) (reverse engineering with agents).
+I also contribute to [AnyPS5](https://github.com/boykopovar/AnyPS5) (C++, ports PS5 executables to Linux and Windows), [Millennium](https://github.com/SteamClientHomebrew/Millennium) (Steam themes and plugins), [Sunbird](https://github.com/sunbird-tools/sunbird) (plugins for Discord's native client) and [rea](https://github.com/morluto/rea) (reverse engineering with agents).
 
 <!-- Generated daily by .github/workflows/snake.yml into the "output" branch -->
 <p align="center">
