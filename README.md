@@ -55,6 +55,9 @@ Makes Discord look like a tiling-WM Linux rice. A theme and a few plugins for Ve
 **[steam-rice](https://github.com/Plyxen/steam-rice)** · JavaScript, CSS<br />
 The same look for Steam, as a Millennium theme.
 
+**[ss-rice](https://github.com/Plyxen/ss-rice)** · Rust<br />
+A screenshare scanner for CS:GO, CS2 and Minecraft in the same look. It checks a Windows PC for traces of cheats and writes a report, without changing anything.
+
 **[claude-code-multi-pc](https://github.com/Plyxen/claude-code-multi-pc)** · JavaScript, Cloudflare Workers<br />
 Runs Claude Code across several PCs and accounts as one team, with one lead Claude handing out tasks.
 
