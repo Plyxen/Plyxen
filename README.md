@@ -45,7 +45,7 @@ Outside games I've made an Android app for small shops and a way to run Claude C
 ### Tools and bots
 
 - **[claude-code-multi-pc](https://github.com/Plyxen/claude-code-multi-pc)** · Runs Claude Code on several PCs as one team, with a lead Claude handing out tasks `JS` `Workers`
-- **[lua-decode-check](https://github.com/Plyxen/lua-decode-check)** · Decodes protected Lua scripts and checks them for malware without running them `Python`
+- **[lua-deobfuscator-scanner](https://github.com/Plyxen/lua-deobfuscator-scanner)** · Opens protected Lua scripts and finds RATs and stealers without running them `Python`
 - **[Price Labels](https://github.com/Plyxen/price-labels)** · Android app for small shops: shelf price labels, stock and ordering `Java`
 - **[csgo-chat-translator](https://github.com/Plyxen/csgo-chat-translator)** · Tray app that translates Russian chat in legacy CS:GO, both ways `C#`
 - **[marketalerts](https://github.com/Plyxen/marketalerts)** · Discord alerts for SEC filings, news and price drops on stocks you hold `Python`
